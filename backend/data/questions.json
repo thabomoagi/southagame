@@ -1,0 +1,57 @@
+[
+  {
+    "prompt": "Which of these colours is NOT on the South African national flag?",
+    "options": ["Orange", "Green", "Black", "Blue"],
+    "correct_option_index": 0
+  },
+  {
+    "prompt": "Which South African kwaito legend released the iconic 2000 hit song 'Nkalakatha'?",
+    "options": ["Zola 7", "Mandoza", "Arthur Mafokate", "Brown Dash"],
+    "correct_option_index": 1
+  },
+  {
+    "prompt": "Which South African city is famously known as the 'City of Gold' (eGoli)?",
+    "options": ["Pretoria", "Cape Town", "Johannesburg", "Durban"],
+    "correct_option_index": 2
+  },
+  {
+    "prompt": "In South African politics, what does the acronym 'DA' stand for?",
+    "options": [
+      "Democratic Alliance",
+      "Democratic Assembly",
+      "Development Association",
+      "Direct Action"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "prompt": "What is the official nickname of South Africa's senior men's national soccer team?",
+    "options": ["Amajita", "Banyana Banyana", "AmaGlug-glug", "Bafana Bafana"],
+    "correct_option_index": 3
+  },
+  {
+    "prompt": "Which South African mountain is famous for its flat top overlooking The Mother City?",
+    "options": ["Drakensberg", "Table Mountain", "Magaliesberg", "Paarl Rock"],
+    "correct_option_index": 1
+  },
+  {
+    "prompt": "What is the name of South Africa's national rugby union team?",
+    "options": ["The Proteas", "The Springboks", "The Blitzboks", "The Cheetahs"],
+    "correct_option_index": 1
+  },
+  {
+    "prompt": "Which of these cities serves as South Africa's administrative capital?",
+    "options": ["Bloemfontein", "Johannesburg", "Cape Town", "Pretoria"],
+    "correct_option_index": 3
+  },
+  {
+    "prompt": "Which animal is NOT part of South Africa's famous 'Big Five'?",
+    "options": ["Cheetah", "Leopard", "Cape Buffalo", "Rhinoceros"],
+    "correct_option_index": 0
+  },
+  {
+    "prompt": "What is the official currency of South Africa?",
+    "options": ["Pula", "Shilling", "Rand", "Kwacha"],
+    "correct_option_index": 2
+  }
+]
