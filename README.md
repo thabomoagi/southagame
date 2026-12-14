@@ -1,19 +1,19 @@
-# How Southa Are You? 🇿🇦
+# How Southa Are You?
 
 > **Live Production App:** [https://southagame.co.za](https://southagame.co.za)
 
-**Southa** is a full-stack, production-grade South African trivia and party game celebrating local culture, history, slang, and general knowledge. Engineered to showcase **AWS Cloud Architecture (SAA-C03)**, **AI Automation**, **Full-Stack Engineering**, and **Linux Systems Administration**.
+**Southa** is a full-stack, production-grade South African trivia and party game celebrating local culture, history, slang, and general knowledge. Engineered to showcase AWS Cloud Architecture (SAA-C03), AI Automation, Full-Stack Engineering, and Linux Systems Administration.
 
 ---
 
-## 🚀 Live Architecture & Infrastructure
+## Live Architecture & Infrastructure
 
-Southa is fully deployed and live on a robust, enterprise-grade cloud stack:
+Southa is fully deployed and live on a robust cloud stack:
 
-- **Frontend:** Built with **React, TypeScript, and Vite**, hosted globally on **Cloudflare Pages** for lightning-fast edge delivery.
-- **Backend:** Powered by **FastAPI (Python)**, deployed on an **AWS Ubuntu EC2** instance with an **Elastic IP**, managed via **Caddy** as a reverse proxy with automated SSL/TLS, and secured with custom **AWS Security Groups** (SSH, HTTP, HTTPS).
-- **Database & AI:** Hosted on **Neon Serverless PostgreSQL** utilizing **`pgvector`** for semantic similarity search, integrated with **Google Gemini AI** for intelligent question drafting and automated curation.
-- **Authentication:** Secured using **Neon Auth** with strict JWT signature verification.
+- **Frontend:** Built with React, TypeScript, and Vite, hosted globally on Cloudflare Pages for fast edge delivery.
+- **Backend:** Powered by FastAPI (Python), deployed on an AWS Ubuntu EC2 instance with an Elastic IP, managed via Caddy as a reverse proxy with automated SSL/TLS, and secured with custom AWS Security Groups.
+- **Database & AI:** Hosted on Neon Serverless PostgreSQL utilizing `pgvector` for semantic similarity search, integrated with Google Gemini AI for intelligent question drafting and automated curation.
+- **Authentication:** Secured using Neon Auth with strict JWT signature verification.
 
 | EC2 Security Groups (Inbound) | Elastic IP Association | Server Backend Live |
 | :---: | :---: | :---: |
@@ -21,19 +21,19 @@ Southa is fully deployed and live on a robust, enterprise-grade cloud stack:
 
 ---
 
-## 🎮 Game Experience & Guest Mode
+## Game Experience & Guest Mode
 
-Players can jump straight into action with our frictionless **Guest Mode**—allowing users to experience a complete trial round without friction before unlocking full features, leaderboards, and unlimited gameplay upon signing in.
+Players can jump straight into action with our frictionless Guest Mode allowing users to experience a complete trial round without friction before unlocking full features, leaderboards, and unlimited gameplay upon signing in.
 
-| Sign In & Auth | Guest Mode / Trial Limit | Live Gameplay |
-| :---: | :---: | :---: |
-| ![Sign In](public/11.frontend-signin-page.png) | ![Guest Mode](public/7.guestmode-live.png) | ![Gameplay](public/3.alembic-migration-initial.png) |
+| Sign In & Auth | Guest Mode / Trial Limit |
+| :---: | :---: |
+| ![Sign In](public/11.frontend-signin-page.png) | ![Guest Mode](public/7.guestmode-live.png) |
 
 ---
 
-## 🤖 AI-Powered Admin Question Workshop
+## AI-Powered Admin Question Workshop
 
-Admins get a dedicated intelligent dashboard (`/admin`) powered by **Google Gemini AI** and vector embeddings to effortlessly curate and expand the game's question bank:
+Admins get a dedicated intelligent dashboard (`/admin`) powered by Google Gemini AI and vector embeddings to effortlessly curate and expand the game question bank:
 
 1. **AI Chat Drafts:** Real-time conversational AI prompts for South African cultural, historical, and slang questions.
 2. **pgvector Similarity Check:** Automatically detects and prevents duplicate questions by checking cosine distance embeddings against existing database records before approval.
@@ -44,16 +44,16 @@ Admins get a dedicated intelligent dashboard (`/admin`) powered by **Google Gemi
 
 ---
 
-## 🛠️ Tech Stack & Engineering Highlights
+## Tech Stack & Engineering Highlights
 
-- **Cloud & DevOps:** AWS EC2, Elastic IP, Security Groups, Caddy Web Server, Cloudflare Pages, Linux (Ubuntu), Git / GitHub CI/CD.
+- **Cloud & DevOps:** AWS EC2, Elastic IP, Security Groups, Caddy Web Server, Cloudflare Pages, Linux (Ubuntu), Git CI/CD.
 - **Backend:** Python 3, FastAPI, SQLAlchemy 2 (Async), Alembic, Pydantic, PyJWT / JWK validation.
 - **Database & AI:** PostgreSQL (Neon), `pgvector` embeddings, Google Gemini API (`google-genai`).
-- **Frontend:** React 18, TypeScript, Vite, Tailwind-inspired CSS architecture.
+- **Frontend:** React 18, TypeScript, Vite.
 
 ---
 
-## ⚙️ Local Development & Setup
+## Local Development & Setup
 
 ### 1. Backend Setup
 
@@ -77,7 +77,7 @@ npm run dev
 
 ---
 
-## 📜 Development & Infrastructure Logs
+## Development & Infrastructure Logs
 
 | Step | Description | Screenshot Reference |
 | :--- | :--- | :--- |
