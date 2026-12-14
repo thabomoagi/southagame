@@ -3,8 +3,6 @@
 Southa is a South African trivia and party game celebrating local culture, history, slang, and general knowledge. Test your knowledge across multiple game modes, beat the timer, and see how South African you really are.
 
 ![Frontend Sign In](public/11.frontend-signin-page.png)
-![Guest Limit](public/12.frontend-guest-limit.png)
-![Admin Question Workshop](public/15.admin-page-ai-chatbot.png)
 
 A South African trivia and party game. Originally a Java / Spring Boot backend with a
 SvelteKit frontend; the backend has been rebuilt in Python (FastAPI + PostgreSQL) while
@@ -121,6 +119,14 @@ Admin access is guarded by `require_admin_user` in `backend/app/core/auth.py`, w
 ![LangChain / AI Service Setup](public/13.langchain-install.png)
 ![Admin E2E Test Suite](public/14.end-to-end-test-admin.png)
 ![Admin Question Workshop Live Test](public/15.admin-page-ai-chatbot.png)
+
+## AWS EC2 Backend Cloud Setup
+
+Setting up AWS EC2 for hosting the backend application:
+
+![EC2 Inbound Security Group](public/cloud/1.ec2-inbound-sg.png)
+![EC2 Outbound Security Group](public/cloud/2.ec2-outboud-sg.png)
+![EC2 Elastic IP Association](public/cloud/3.ec2-elacticIP-association.png)
 
 ## Tech Stack
 
