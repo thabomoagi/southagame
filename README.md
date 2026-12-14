@@ -16,16 +16,6 @@ The React frontend features complete user authentication, guest limits, gameplay
 - **01 · Draft**: AI-assisted question chat where admins can prompt topics, places, persons, or difficulties (e.g. asking for South African music or history questions and getting immediate live AI suggestions and drafts).
 - **02 · Review**: Approval preview and duplicate review using pgvector embeddings before approving and adding questions to the Southa! question pool.
 
-### Frontend Screenshots
-
-| Frontend Sign In | Guest Limit | Admin Question Workshop | Gameplay | Registration / Auth |
-| :---: | :---: | :---: | :---: | :---: |
-| ![Sign In](public/11.frontend-signin-page.png) | ![Guest Limit](public/12.frontend-guest-limit.png) | ![Admin Chatbot](public/15.admin-page-ai-chatbot.png) | ![Gameplay](public/3.alembic-migration-initial.png) | ![Register](public/1.health-check-ssl-mode-error.png) |
-
-| Admin Ingestion Setup | End-to-End Admin Test |
-| :---: | :---: |
-| ![LangChain Install](public/13.langchain-install.png) | ![Admin E2E Test](public/14.end-to-end-test-admin.png) |
-
 ## Backend Rebuild Log
 
 Screenshots for each step are in [`public/`](public).
@@ -124,9 +114,9 @@ Admin access is guarded by `require_admin_user` in `backend/app/core/auth.py`, w
 
 Setting up AWS EC2 for hosting the backend application:
 
-![EC2 Inbound Security Group](public/cloud/1.ec2-inbound-sg.png)
-![EC2 Outbound Security Group](public/cloud/2.ec2-outboud-sg.png)
-![EC2 Elastic IP Association](public/cloud/3.ec2-elacticIP-association.png)
+![EC2 Inbound Security Group](public/1.ec2-inbound-sg.png)
+![EC2 Outbound Security Group](public/2.ec2-outboud-sg.png)
+![EC2 Elastic IP Association](public/3.ec2-elacticIP-association.png)
 
 ## Tech Stack
 
